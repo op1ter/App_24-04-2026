@@ -14,7 +14,8 @@ function App() {
   const [imgBiscoito, setImgBiscoito] = useState(require('./src/img/BS02_biscoito.png'));
 
   function alteraStatusBiscoito(){
-    alert('Oi');
+    setTextoBotao('Nova Tentativa');
+    setImgBiscoito(require('./src/img/BS01_biscoitoAberto.png'));
   }
   return (
     <View style={estilos.areaFundo}>
